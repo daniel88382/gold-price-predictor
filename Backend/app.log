@@ -1,0 +1,62 @@
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+INFO:root:Prediction: UP
+ERROR:yfinance:
+1 Failed download:
+ERROR:yfinance:['GC=F']: TypeError("'NoneType' object is not subscriptable")
+ERROR:yfinance:
+1 Failed download:
+ERROR:yfinance:['INR=X']: TypeError("'NoneType' object is not subscriptable")
+ERROR:yfinance:
+1 Failed download:
+ERROR:yfinance:['GC=F']: TypeError("'NoneType' object is not subscriptable")
+ERROR:yfinance:
+1 Failed download:
+ERROR:yfinance:['INR=X']: TypeError("'NoneType' object is not subscriptable")
+ERROR:yfinance:
+1 Failed download:
+ERROR:yfinance:['GC=F']: TypeError("'NoneType' object is not subscriptable")
+ERROR:yfinance:
+1 Failed download:
+ERROR:yfinance:['INR=X']: TypeError("'NoneType' object is not subscriptable")
+ERROR:yfinance:
+1 Failed download:
+ERROR:yfinance:['GC=F']: TypeError("'NoneType' object is not subscriptable")
+ERROR:yfinance:
+1 Failed download:
+ERROR:yfinance:['INR=X']: TypeError("'NoneType' object is not subscriptable")
